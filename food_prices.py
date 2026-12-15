@@ -4,7 +4,7 @@ import missingno as msno
 import pandas as pd
 
 
-data = pd.read_csv("wfp_food_prices_ken (1).csv")
+data = pd.read_csv("wfp_food_prices_ken.csv")
 
 if str(data.iloc[0, 0]).startswith("#"):
     data = data.iloc[1:].reset_index(drop=True)
