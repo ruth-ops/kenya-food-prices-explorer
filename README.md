@@ -8,7 +8,20 @@ An interactive 3-tab **Gradio** web application built with **Pandas**, **Matplot
 - **Tab 3 — Price Assistant:** A rule-based Pandas chatbot that answers questions about commodity and market prices across Kenya.
 
 ## How to Run Locally
+
 1. Clone this repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/ruth-ops/kenya-food-prices-explorer.git
    cd kenya-food-prices-explorer
+   ```
+
+2. Install the required libraries:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. Launch the Gradio app:
+   ```bash
+   python food_prices.py
+   ```
+
