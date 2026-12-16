@@ -2,6 +2,7 @@ import gradio as gr
 import matplotlib.pyplot as plt
 import missingno as msno
 import pandas as pd
+import os
 
 
 data = pd.read_csv("wfp_food_prices_ken.csv")
@@ -247,4 +248,4 @@ with gr.Blocks() as app:
             )
             gr.ChatInterface(fn=chat_bot)
 
-app.launch()
+app.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 7860)))
