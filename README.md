@@ -24,4 +24,5 @@ An interactive 3-tab **Gradio** web application built with **Pandas**, **Matplot
    ```bash
    python food_prices.py
    ```
-
+## Live App
+**[Open Kenya food prices explorer on render](https://kenya-food-prices-explorer.onrender.com/)
